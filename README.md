@@ -4,6 +4,14 @@ A set of PowerShell scripts to **install, enable, check, and remove WSL2** on Wi
 
 ---
 
+## Background
+
+This project was built for a work environment where WSL2 was disabled by default across the tenant as part of the organisation's security standards. Certain groups — such as developers and engineers — had a legitimate need for WSL2, so it was approved and enabled selectively for those groups only. Rather than walking each user through the manual setup, these scripts were created to handle the full process automatically: enabling the required Windows features that were blocked by policy, installing the WSL2 kernel, and setting up a Linux distribution in one go.
+
+If you are in a similar situation — managing a Windows tenant where WSL2 is off by default and only specific groups are permitted to use it — these scripts can help streamline the rollout for approved users.
+
+---
+
 ## Scripts
 
 | Script | Description |
