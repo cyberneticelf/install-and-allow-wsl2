@@ -1,0 +1,11 @@
+# PowerShell
+*.ps1xml
+*.psd1.bak
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temp files
+*.tmp
+*.log
